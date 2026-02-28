@@ -1,0 +1,11 @@
+Student_ID,Name,Department,Math,Science,English,Attendance_Percentage,Semester
+1,Amit,CSE,85,78,88,92,1
+2,Riya,ECE,75,82,79,88,1
+3,Arjun,MECH,90,85,91,95,1
+4,Priya,CSE,68,74,72,80,1
+5,Rahul,ECE,88,89,84,90,2
+6,Sneha,MECH,92,90,93,96,2
+7,Vikram,CSE,70,65,72,75,2
+8,Anjali,ECE,82,78,80,85,3
+9,Kiran,MECH,76,72,70,78,3
+10,Divya,CSE,89,91,87,94,3

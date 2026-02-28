@@ -1,0 +1,11 @@
+Patient_ID,Age,Gender,Blood_Pressure,Heart_Rate,Cholesterol_Level,Diagnosis,Days_Admitted
+101,45,Male,130,80,200,Hypertension,3
+102,60,Female,150,85,240,Diabetes,5
+103,35,Male,120,75,180,Healthy,1
+104,50,Female,140,82,220,Cardiac Issue,4
+105,29,Male,118,72,170,Healthy,1
+106,65,Female,160,90,260,Hypertension,6
+107,48,Male,135,78,210,Cardiac Issue,3
+108,55,Female,145,84,230,Diabetes,4
+109,40,Male,125,76,195,Healthy,2
+110,70,Female,170,92,280,Hypertension,7
